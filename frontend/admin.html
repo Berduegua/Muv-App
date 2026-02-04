@@ -6,8 +6,8 @@
     <title>Painel Administrativo | MuvêApp</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
-    <header class="topbar">
+  <body class="app-shell">
+    <header class="topbar app-header">
       <a class="logo" href="index.html">
         <span class="logo-mark">M</span>
         <div>
@@ -21,10 +21,21 @@
       </nav>
     </header>
 
-    <main class="page">
-      <section class="page-header">
+    <main class="app-main">
+      <section class="app-hero">
+        <span class="pill dark">Admin</span>
         <h1>Dashboard regional</h1>
-        <p>Visão geral das corridas, motoristas ativos e faturamento.</p>
+        <p class="app-subtitle">Visão geral das corridas, motoristas ativos e faturamento.</p>
+        <div class="stat-cards">
+          <div class="stat-card">
+            <strong>312</strong>
+            <span class="app-subtitle">Motoristas ativos</span>
+          </div>
+          <div class="stat-card">
+            <strong>R$ 92 mil</strong>
+            <span class="app-subtitle">Faturamento mensal</span>
+          </div>
+        </div>
       </section>
 
       <section class="metrics">
@@ -115,6 +126,13 @@
         </div>
       </section>
     </main>
+
+    <nav class="bottom-nav">
+      <a class="active" href="admin.html">Dashboard</a>
+      <a href="support.html">Suporte</a>
+      <a href="passenger.html">Usuários</a>
+      <a href="profile.html">Conta</a>
+    </nav>
 
     <footer class="footer">
       <p>© 2024 MuvêApp. Feito para o interior do Ceará.</p>

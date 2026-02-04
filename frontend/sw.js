@@ -9,6 +9,7 @@ const ASSETS = [
   "/admin.html",
   "/ride.html",
   "/support.html",
+  "/profile.html",
   "/styles.css",
   "/app.js",
   "/manifest.json",

@@ -6,8 +6,8 @@
     <title>Painel do Motorista | MuvêApp</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
-    <header class="topbar">
+  <body class="app-shell">
+    <header class="topbar app-header">
       <a class="logo" href="index.html">
         <span class="logo-mark">M</span>
         <div>
@@ -21,10 +21,21 @@
       </nav>
     </header>
 
-    <main class="page">
-      <section class="page-header">
+    <main class="app-main">
+      <section class="app-hero">
+        <span class="pill dark">Motorista</span>
         <h1>Bem-vindo, Carlos!</h1>
-        <p>Gerencie suas corridas e documentos por aqui.</p>
+        <p class="app-subtitle">Gerencie suas corridas e documentos por aqui.</p>
+        <div class="stat-cards">
+          <div class="stat-card">
+            <strong>R$ 684</strong>
+            <span class="app-subtitle">Ganhos semanais</span>
+          </div>
+          <div class="stat-card">
+            <strong>Online</strong>
+            <span class="app-subtitle">Status atual</span>
+          </div>
+        </div>
       </section>
 
       <section class="grid-two">
@@ -90,6 +101,13 @@
         </div>
       </section>
     </main>
+
+    <nav class="bottom-nav">
+      <a class="active" href="driver.html">Painel</a>
+      <a href="ride.html">Corrida</a>
+      <a href="support.html">Suporte</a>
+      <a href="profile.html">Conta</a>
+    </nav>
 
     <footer class="footer">
       <p>© 2024 MuvêApp. Feito para o interior do Ceará.</p>

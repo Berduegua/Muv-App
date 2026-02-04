@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Conta | MuvêApp</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="app-shell">
+    <header class="topbar app-header">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">M</span>
+        <div>
+          <p class="logo-name">MuvêApp</p>
+          <p class="logo-tagline">Conta</p>
+        </div>
+      </a>
+      <nav class="top-actions">
+        <a class="btn btn-ghost" href="support.html">Suporte</a>
+      </nav>
+    </header>
+
+    <main class="app-main">
+      <section class="app-hero">
+        <span class="pill dark">Perfil</span>
+        <h1>Minha conta</h1>
+        <p class="app-subtitle">Gerencie dados pessoais e preferências de corrida.</p>
+      </section>
+
+      <section class="grid-two">
+        <div class="card">
+          <h2>Dados pessoais</h2>
+          <form class="form-grid">
+            <label>
+              <span>Nome completo</span>
+              <input type="text" value="Ana Rodrigues" />
+            </label>
+            <label>
+              <span>Telefone</span>
+              <input type="tel" value="(88) 9 9999-9999" />
+            </label>
+            <label>
+              <span>E-mail</span>
+              <input type="email" value="ana@email.com" />
+            </label>
+            <button class="btn btn-primary" type="submit">Salvar alterações</button>
+          </form>
+        </div>
+        <div class="card">
+          <h2>Preferências</h2>
+          <form class="form-grid">
+            <label>
+              <span>Forma de pagamento padrão</span>
+              <select>
+                <option>Pix</option>
+                <option>Dinheiro</option>
+                <option>Cartão (em breve)</option>
+              </select>
+            </label>
+            <label>
+              <span>Notificações</span>
+              <select>
+                <option>Receber atualizações de corrida</option>
+                <option>Somente alertas críticos</option>
+              </select>
+            </label>
+            <button class="btn btn-outline" type="button">Sair</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <a href="passenger.html">Início</a>
+      <a href="ride.html">Corrida</a>
+      <a href="support.html">Suporte</a>
+      <a class="active" href="profile.html">Conta</a>
+    </nav>
+
+    <footer class="footer">
+      <p>© 2024 MuvêApp. Feito para o interior do Ceará.</p>
+      <div>
+        <a href="support.html">Suporte</a>
+        <a href="index.html">Site público</a>
+      </div>
+    </footer>
+  </body>
+</html>

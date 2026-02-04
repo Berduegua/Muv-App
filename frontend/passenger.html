@@ -6,8 +6,8 @@
     <title>Painel do Passageiro | MuvêApp</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
-    <header class="topbar">
+  <body class="app-shell">
+    <header class="topbar app-header">
       <a class="logo" href="index.html">
         <span class="logo-mark">M</span>
         <div>
@@ -21,10 +21,21 @@
       </nav>
     </header>
 
-    <main class="page">
-      <section class="page-header">
+    <main class="app-main">
+      <section class="app-hero">
+        <span class="pill dark">Passageiro</span>
         <h1>Olá, Ana!</h1>
-        <p>Pronta para solicitar sua próxima corrida pelo interior?</p>
+        <p class="app-subtitle">Pronta para solicitar sua próxima corrida pelo interior?</p>
+        <div class="stat-cards">
+          <div class="stat-card">
+            <strong>R$ 28,90</strong>
+            <span class="app-subtitle">Estimativa média</span>
+          </div>
+          <div class="stat-card">
+            <strong>8 min</strong>
+            <span class="app-subtitle">Motorista mais próximo</span>
+          </div>
+        </div>
       </section>
 
       <section class="grid-two">
@@ -49,6 +60,7 @@
             </label>
             <div class="form-actions">
               <button class="btn btn-primary" type="submit">Solicitar</button>
+              <button class="btn btn-outline" type="button">Salvar rota</button>
             </div>
           </form>
         </div>
@@ -58,6 +70,7 @@
             <p><strong>Motorista:</strong> João Silva</p>
             <p><strong>Tempo estimado:</strong> 8 min</p>
             <p><strong>Placa:</strong> OIR-2B11</p>
+            <p><strong>Status:</strong> A caminho do embarque</p>
           </div>
           <button class="btn btn-outline w-100">Acompanhar no mapa</button>
         </div>
@@ -103,6 +116,13 @@
         </div>
       </section>
     </main>
+
+    <nav class="bottom-nav">
+      <a class="active" href="passenger.html">Início</a>
+      <a href="ride.html">Corrida</a>
+      <a href="support.html">Suporte</a>
+      <a href="profile.html">Conta</a>
+    </nav>
 
     <footer class="footer">
       <p>© 2024 MuvêApp. Feito para o interior do Ceará.</p>

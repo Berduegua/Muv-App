@@ -23,6 +23,7 @@ docs/       # Modelagem, fluxos e roadmap
 - `admin.html` (painel administrativo).
 - `ride.html` (acompanhamento de corrida).
 - `support.html` (suporte e FAQ).
+- `profile.html` (conta e preferências).
 
 ## Como executar localmente
 ### Frontend

@@ -6,8 +6,8 @@
     <title>Acompanhar corrida | MuvêApp</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
-    <header class="topbar">
+  <body class="app-shell">
+    <header class="topbar app-header">
       <a class="logo" href="index.html">
         <span class="logo-mark">M</span>
         <div>
@@ -20,10 +20,11 @@
       </nav>
     </header>
 
-    <main class="page">
-      <section class="page-header">
+    <main class="app-main">
+      <section class="app-hero">
+        <span class="pill dark">Corrida</span>
         <h1>Corrida em tempo real</h1>
-        <p>Atualizações dinâmicas com localização do motorista.</p>
+        <p class="app-subtitle">Atualizações dinâmicas com localização do motorista.</p>
       </section>
 
       <section class="grid-two">
@@ -47,6 +48,13 @@
         </div>
       </section>
     </main>
+
+    <nav class="bottom-nav">
+      <a href="passenger.html">Início</a>
+      <a class="active" href="ride.html">Corrida</a>
+      <a href="support.html">Suporte</a>
+      <a href="profile.html">Conta</a>
+    </nav>
 
     <footer class="footer">
       <p>© 2024 MuvêApp. Feito para o interior do Ceará.</p>
