@@ -5,6 +5,7 @@ Aplicativo web responsivo (PWA) para conectar passageiros e motoristas no interi
 ## Estrutura do projeto
 ```
 frontend/   # PWA (HTML/CSS/JS)
+frontend-react/ # Versão React (SPA)
 backend/    # API REST (Node.js/Express + SQLite)
 docs/       # Modelagem, fluxos e roadmap
 ```
@@ -24,6 +25,16 @@ docs/       # Modelagem, fluxos e roadmap
 - `ride.html` (acompanhamento de corrida).
 - `support.html` (suporte e FAQ).
 - `profile.html` (conta e preferências).
+
+## Versão React (SPA)
+Uma versão em React está disponível em `frontend-react/` com roteamento interno usando hash.
+
+```bash
+cd frontend-react
+python -m http.server 5174
+```
+
+Acesse `http://localhost:5174/#/passenger` (ou `#/driver`, `#/admin`, `#/ride`, `#/support`, `#/login`, `#/register`, `#/profile`).
 
 ## Como executar localmente
 ### Frontend
