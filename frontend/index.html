@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MuvêApp | Mobilidade para o interior do Ceará</title>
+    <meta
+      name="description"
+      content="MuvêApp conecta passageiros e motoristas no interior do Ceará com corridas urbanas e intermunicipais seguras e acessíveis."
+    />
+    <meta name="theme-color" content="#1b2f5c" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="logo">
+        <span class="logo-mark">M</span>
+        <div>
+          <p class="logo-name">MuvêApp</p>
+          <p class="logo-tagline">Mobilidade regional inteligente</p>
+        </div>
+      </div>
+      <nav class="top-actions">
+        <a class="btn btn-ghost" href="login.html">Entrar</a>
+        <a class="btn btn-primary" href="register.html">Cadastrar</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <span class="pill">Lançamento no interior do Ceará</span>
+          <h1>
+            Transporte urbano e intermunicipal
+            <span>feito para cidades do interior.</span>
+          </h1>
+          <p>
+            Conectamos passageiros e motoristas com uma plataforma leve, segura e
+            preparada para internet instável. Ideal para quem precisa se mover entre bairros
+            e municípios sem complicação.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="passenger.html">Solicitar corrida</a>
+            <a class="btn btn-outline" href="driver.html">Quero dirigir</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <strong>+3 formas</strong>
+              <span>de pagamento</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>aprovado manualmente</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>suporte regional</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="map-frame">
+            <div class="map-dot origin"></div>
+            <div class="map-line"></div>
+            <div class="map-dot destination"></div>
+          </div>
+          <div class="ride-info">
+            <p class="ride-title">Corrida simulada</p>
+            <p class="ride-route">Crato → Juazeiro do Norte</p>
+            <div class="ride-grid">
+              <div>
+                <span class="label">Tempo estimado</span>
+                <strong>22 min</strong>
+              </div>
+              <div>
+                <span class="label">Valor previsto</span>
+                <strong>R$ 28,90</strong>
+              </div>
+            </div>
+            <a class="btn btn-primary w-100" href="ride.html">Confirmar chamada</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="section-title">
+          <h2>Funcionalidades para cada perfil</h2>
+          <p>Experiência otimizada para passageiros, motoristas e gestão local.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Passageiro</h3>
+            <ul>
+              <li>Cadastro rápido com telefone + OTP.</li>
+              <li>Solicitação via mapa e estimativa de preço.</li>
+              <li>Pagamento em dinheiro, Pix ou cartão (em breve).</li>
+              <li>Acompanhamento em tempo real e histórico.</li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <h3>Motorista</h3>
+            <ul>
+              <li>Envio de documentos e aprovação manual.</li>
+              <li>Recebimento de chamadas e navegação integrada.</li>
+              <li>Controle de ganhos e histórico detalhado.</li>
+              <li>Status online/offline com alertas instantâneos.</li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <h3>Administrador</h3>
+            <ul>
+              <li>Dashboard com corridas, faturamento e ativos.</li>
+              <li>Gestão de usuários e suporte em tempo real.</li>
+              <li>Definição de taxas e comissões regionais.</li>
+              <li>Mapa de corridas ativas e segurança.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="architecture">
+        <div class="section-title">
+          <h2>Arquitetura pronta para escalar</h2>
+          <p>Stack modular, API REST segura e pronta para integrações futuras.</p>
+        </div>
+        <div class="architecture-grid">
+          <div class="arch-card">
+            <h4>Frontend PWA</h4>
+            <p>Mobile first, offline friendly e com instalação rápida.</p>
+          </div>
+          <div class="arch-card">
+            <h4>Backend escalável</h4>
+            <p>Node.js + Express, autenticação JWT e filas para eventos.</p>
+          </div>
+          <div class="arch-card">
+            <h4>Banco relacional</h4>
+            <p>PostgreSQL com rotas para métricas e histórico.</p>
+          </div>
+          <div class="arch-card">
+            <h4>Integrações futuras</h4>
+            <p>Gateway de pagamento, push e app nativo.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div>
+          <h2>Pronto para rodar em cidades do interior.</h2>
+          <p>
+            Uma solução leve para dispositivos intermediários, com suporte local e
+            operação regional.
+          </p>
+        </div>
+        <button class="btn btn-primary">Falar com o time MuvêApp</button>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2024 MuvêApp. Feito para o interior do Ceará.</p>
+      <div>
+        <a href="support.html">Suporte</a>
+        <a href="admin.html">Painel Admin</a>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

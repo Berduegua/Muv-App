@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Painel Administrativo | MuvêApp</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">M</span>
+        <div>
+          <p class="logo-name">MuvêApp</p>
+          <p class="logo-tagline">Admin</p>
+        </div>
+      </a>
+      <nav class="top-actions">
+        <a class="btn btn-ghost" href="support.html">Suporte</a>
+        <button class="btn btn-primary">Nova taxa</button>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="page-header">
+        <h1>Dashboard regional</h1>
+        <p>Visão geral das corridas, motoristas ativos e faturamento.</p>
+      </section>
+
+      <section class="metrics">
+        <div class="card metric">
+          <strong>1.284</strong>
+          <span>Corridas realizadas</span>
+        </div>
+        <div class="card metric">
+          <strong>312</strong>
+          <span>Motoristas ativos</span>
+        </div>
+        <div class="card metric">
+          <strong>R$ 92 mil</strong>
+          <span>Faturamento mensal</span>
+        </div>
+      </section>
+
+      <section class="grid-two">
+        <div class="card">
+          <h2>Aprovação de motoristas</h2>
+          <ul class="list">
+            <li>
+              <div>
+                <strong>Maria de Souza</strong>
+                <span>Juazeiro do Norte · 3 docs enviados</span>
+              </div>
+              <div class="inline-actions">
+                <button class="btn btn-outline">Reprovar</button>
+                <button class="btn btn-primary">Aprovar</button>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Pedro Lima</strong>
+                <span>Crato · 2 docs enviados</span>
+              </div>
+              <div class="inline-actions">
+                <button class="btn btn-outline">Reprovar</button>
+                <button class="btn btn-primary">Aprovar</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Corridas em tempo real</h2>
+          <div class="status-block">
+            <p><strong>Corrida 24B1</strong></p>
+            <p>Passageiro: Ana · Motorista: João</p>
+            <p>Status: Em andamento · 8 min</p>
+          </div>
+          <div class="status-block">
+            <p><strong>Corrida 24B2</strong></p>
+            <p>Passageiro: Lívia · Motorista: Carlos</p>
+            <p>Status: Aguardando motorista · 2 min</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid-two">
+        <div class="card">
+          <h2>Gestão de usuários</h2>
+          <form class="form-grid">
+            <label>
+              <span>Buscar usuário</span>
+              <input type="text" placeholder="Nome, telefone ou cidade" />
+            </label>
+            <button class="btn btn-primary" type="submit">Pesquisar</button>
+          </form>
+        </div>
+        <div class="card">
+          <h2>Suporte & bloqueios</h2>
+          <ul class="list">
+            <li>
+              <div>
+                <strong>Chamado #402</strong>
+                <span>Passageiro reportou atraso</span>
+              </div>
+              <span class="chip warning">Em análise</span>
+            </li>
+            <li>
+              <div>
+                <strong>Bloqueio solicitado</strong>
+                <span>Motorista com avaliação baixa</span>
+              </div>
+              <span class="chip muted">Pendente</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2024 MuvêApp. Feito para o interior do Ceará.</p>
+      <div>
+        <a href="support.html">Suporte</a>
+        <a href="index.html">Site público</a>
+      </div>
+    </footer>
+  </body>
+</html>

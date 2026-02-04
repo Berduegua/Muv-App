@@ -1,1 +1,48 @@
-# Muv-App
+# MuvêApp
+
+Aplicativo web responsivo (PWA) para conectar passageiros e motoristas no interior do Ceará, com foco em cidades do interior e operação local.
+
+## Estrutura do projeto
+```
+frontend/   # PWA (HTML/CSS/JS)
+backend/    # API REST (Node.js/Express + SQLite)
+docs/       # Modelagem, fluxos e roadmap
+```
+
+## Principais entregáveis
+- Interface mobile-first preparada para instalação como PWA.
+- API REST segura com autenticação por OTP e JWT.
+- Modelagem do banco de dados relacional.
+- Documentação de fluxos e roadmap de evolução.
+
+## Páginas do frontend
+- `index.html` (site público).
+- `login.html` e `register.html` (acesso e cadastro).
+- `passenger.html` (painel do passageiro).
+- `driver.html` (painel do motorista).
+- `admin.html` (painel administrativo).
+- `ride.html` (acompanhamento de corrida).
+- `support.html` (suporte e FAQ).
+
+## Como executar localmente
+### Frontend
+```bash
+cd frontend
+python -m http.server 5173
+```
+Acesse `http://localhost:5173`.
+
+### Backend
+```bash
+cd backend
+npm install
+npm run dev
+```
+A API estará em `http://localhost:4000/health`.
+
+### Endpoints principais (MVP)
+- `POST /v1/auth/otp/request` envia OTP para login.
+- `POST /v1/auth/otp/verify` autentica e retorna JWT.
+- `POST /v1/rides` cria uma corrida (passageiro).
+- `PATCH /v1/rides/:id/status` atualiza status (motorista/admin).
+- `GET /v1/admin/metrics` métricas básicas do painel.

@@ -1,0 +1,16 @@
+{
+  "name": "MuvêApp",
+  "short_name": "MuvêApp",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f7f9fc",
+  "theme_color": "#1b2f5c",
+  "description": "Conecta passageiros e motoristas no interior do Ceará.",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

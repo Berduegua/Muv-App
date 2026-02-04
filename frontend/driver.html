@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Painel do Motorista | MuvêApp</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">M</span>
+        <div>
+          <p class="logo-name">MuvêApp</p>
+          <p class="logo-tagline">Motorista</p>
+        </div>
+      </a>
+      <nav class="top-actions">
+        <button class="btn btn-ghost">Ficar offline</button>
+        <a class="btn btn-primary" href="support.html">Suporte</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="page-header">
+        <h1>Bem-vindo, Carlos!</h1>
+        <p>Gerencie suas corridas e documentos por aqui.</p>
+      </section>
+
+      <section class="grid-two">
+        <div class="card">
+          <h2>Chamadas disponíveis</h2>
+          <div class="status-block">
+            <p><strong>Origem:</strong> Praça da Sé</p>
+            <p><strong>Destino:</strong> Rodoviária</p>
+            <p><strong>Pagamento:</strong> Pix</p>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-outline">Recusar</button>
+            <button class="btn btn-primary">Aceitar</button>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Envio de documentos</h2>
+          <form class="form-grid">
+            <label>
+              <span>CNH</span>
+              <input type="file" />
+            </label>
+            <label>
+              <span>CRLV</span>
+              <input type="file" />
+            </label>
+            <label>
+              <span>Selfie</span>
+              <input type="file" />
+            </label>
+            <button class="btn btn-primary" type="submit">Enviar para aprovação</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="grid-two">
+        <div class="card">
+          <h2>Ganhos da semana</h2>
+          <div class="metric">
+            <strong>R$ 684,00</strong>
+            <span>22 corridas concluídas</span>
+          </div>
+          <button class="btn btn-outline w-100">Ver relatório completo</button>
+        </div>
+        <div class="card">
+          <h2>Histórico recente</h2>
+          <ul class="list">
+            <li>
+              <div>
+                <strong>Centro → Aeroporto</strong>
+                <span>R$ 34,00 · 18 min</span>
+              </div>
+              <span class="chip success">Concluída</span>
+            </li>
+            <li>
+              <div>
+                <strong>Milagres → Brejo Santo</strong>
+                <span>R$ 58,00 · 45 min</span>
+              </div>
+              <span class="chip muted">Em análise</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2024 MuvêApp. Feito para o interior do Ceará.</p>
+      <div>
+        <a href="support.html">Suporte</a>
+        <a href="admin.html">Painel Admin</a>
+      </div>
+    </footer>
+  </body>
+</html>

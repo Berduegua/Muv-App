@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Painel do Passageiro | MuvêApp</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">M</span>
+        <div>
+          <p class="logo-name">MuvêApp</p>
+          <p class="logo-tagline">Passageiro</p>
+        </div>
+      </a>
+      <nav class="top-actions">
+        <a class="btn btn-ghost" href="ride.html">Nova corrida</a>
+        <a class="btn btn-primary" href="support.html">Suporte</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="page-header">
+        <h1>Olá, Ana!</h1>
+        <p>Pronta para solicitar sua próxima corrida pelo interior?</p>
+      </section>
+
+      <section class="grid-two">
+        <div class="card">
+          <h2>Solicitar corrida</h2>
+          <form class="form-grid">
+            <label>
+              <span>Origem</span>
+              <input type="text" placeholder="Rua, bairro ou ponto" />
+            </label>
+            <label>
+              <span>Destino</span>
+              <input type="text" placeholder="Cidade, bairro ou ponto" />
+            </label>
+            <label>
+              <span>Forma de pagamento</span>
+              <select>
+                <option>Dinheiro</option>
+                <option>Pix</option>
+                <option>Cartão (em breve)</option>
+              </select>
+            </label>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Solicitar</button>
+            </div>
+          </form>
+        </div>
+        <div class="card">
+          <h2>Corrida em andamento</h2>
+          <div class="status-block">
+            <p><strong>Motorista:</strong> João Silva</p>
+            <p><strong>Tempo estimado:</strong> 8 min</p>
+            <p><strong>Placa:</strong> OIR-2B11</p>
+          </div>
+          <button class="btn btn-outline w-100">Acompanhar no mapa</button>
+        </div>
+      </section>
+
+      <section class="grid-two">
+        <div class="card">
+          <h2>Histórico recente</h2>
+          <ul class="list">
+            <li>
+              <div>
+                <strong>Crato → Barbalha</strong>
+                <span>R$ 18,00 · 12 min</span>
+              </div>
+              <span class="chip success">Concluída</span>
+            </li>
+            <li>
+              <div>
+                <strong>Juazeiro → Caririaçu</strong>
+                <span>R$ 42,00 · 35 min</span>
+              </div>
+              <span class="chip muted">Agendada</span>
+            </li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Avaliar motorista</h2>
+          <form class="form-grid">
+            <label>
+              <span>Nota</span>
+              <select>
+                <option>5 - Excelente</option>
+                <option>4 - Bom</option>
+                <option>3 - Regular</option>
+              </select>
+            </label>
+            <label>
+              <span>Comentário</span>
+              <textarea rows="3" placeholder="Conte como foi a corrida"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Enviar avaliação</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2024 MuvêApp. Feito para o interior do Ceará.</p>
+      <div>
+        <a href="support.html">Suporte</a>
+        <a href="admin.html">Painel Admin</a>
+      </div>
+    </footer>
+  </body>
+</html>
