@@ -38,41 +38,56 @@
         </div>
       </section>
 
-      <section class="grid-two">
-        <div class="card">
-          <h2>Solicitar corrida</h2>
-          <form class="form-grid">
-            <label>
-              <span>Origem</span>
-              <input type="text" placeholder="Rua, bairro ou ponto" />
-            </label>
-            <label>
-              <span>Destino</span>
-              <input type="text" placeholder="Cidade, bairro ou ponto" />
-            </label>
-            <label>
-              <span>Forma de pagamento</span>
-              <select>
-                <option>Dinheiro</option>
-                <option>Pix</option>
-                <option>Cartão (em breve)</option>
-              </select>
-            </label>
-            <div class="form-actions">
-              <button class="btn btn-primary" type="submit">Solicitar</button>
-              <button class="btn btn-outline" type="button">Salvar rota</button>
-            </div>
-          </form>
-        </div>
-        <div class="card">
-          <h2>Corrida em andamento</h2>
-          <div class="status-block">
-            <p><strong>Motorista:</strong> João Silva</p>
-            <p><strong>Tempo estimado:</strong> 8 min</p>
-            <p><strong>Placa:</strong> OIR-2B11</p>
-            <p><strong>Status:</strong> A caminho do embarque</p>
+      <section class="dashboard">
+        <div class="grid-two">
+          <div class="card">
+            <h2>Solicitar corrida</h2>
+            <form class="form-grid">
+              <label>
+                <span>Origem</span>
+                <input type="text" placeholder="Rua, bairro ou ponto" />
+              </label>
+              <label>
+                <span>Destino</span>
+                <input type="text" placeholder="Cidade, bairro ou ponto" />
+              </label>
+              <label>
+                <span>Forma de pagamento</span>
+                <select>
+                  <option>Dinheiro</option>
+                  <option>Pix</option>
+                  <option>Cartão (em breve)</option>
+                </select>
+              </label>
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">Solicitar</button>
+                <button class="btn btn-outline" type="button">Salvar rota</button>
+              </div>
+            </form>
           </div>
-          <button class="btn btn-outline w-100">Acompanhar no mapa</button>
+          <div class="card">
+            <h2>Corrida em andamento</h2>
+            <div class="status-block">
+              <p><strong>Motorista:</strong> João Silva</p>
+              <p><strong>Tempo estimado:</strong> 8 min</p>
+              <p><strong>Placa:</strong> OIR-2B11</p>
+              <p><strong>Status:</strong> A caminho do embarque</p>
+            </div>
+            <button class="btn btn-outline w-100">Acompanhar no mapa</button>
+          </div>
+        </div>
+        <div class="card dashboard-map">
+          <h2>Mapa da rota</h2>
+          <div class="map-frame large">
+            <div class="map-dot origin"></div>
+            <div class="map-line"></div>
+            <div class="map-dot destination"></div>
+          </div>
+          <div class="status-block">
+            <p><strong>Origem:</strong> Centro, Crato</p>
+            <p><strong>Destino:</strong> Juazeiro do Norte</p>
+            <p><strong>Tarifa estimada:</strong> R$ 28,90</p>
+          </div>
         </div>
       </section>
 

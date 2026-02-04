@@ -476,6 +476,9 @@ main {
 
 .app-main {
   padding: 1.5rem 1.5rem 6rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
 }
 
 .app-hero {
@@ -526,6 +529,19 @@ main {
   z-index: 20;
 }
 
+.dashboard {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.dashboard-map .map-frame.large {
+  height: 320px;
+}
+
+.dashboard-map .status-block {
+  margin-top: 1rem;
+}
+
 .bottom-nav a {
   font-size: 0.85rem;
   color: var(--muted);
@@ -569,5 +585,22 @@ main {
 
   .app-main {
     padding: 2rem 3rem 6rem;
+  }
+
+  .bottom-nav {
+    position: static;
+    border-top: none;
+    justify-content: flex-start;
+    gap: 1.5rem;
+    padding: 1rem 0 0;
+  }
+
+  .dashboard {
+    grid-template-columns: minmax(320px, 1fr) minmax(360px, 1.2fr);
+    align-items: start;
+  }
+
+  .dashboard-map .map-frame.large {
+    height: 420px;
   }
 }
