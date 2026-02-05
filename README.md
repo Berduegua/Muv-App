@@ -36,6 +36,9 @@ python -m http.server 5174
 
 Acesse `http://localhost:5174/#/passenger` (ou `#/driver`, `#/admin`, `#/ride`, `#/support`, `#/login`, `#/register`, `#/profile`).
 
+### Integração com a API
+A SPA React consome a API em `http://localhost:4000`. Inicie o backend antes de testar login OTP, corridas e métricas administrativas.
+
 ## Como executar localmente
 ### Frontend
 ```bash
